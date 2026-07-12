@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo Juan Lontoh</title>
+<meta name="description" content="Konsultan ERP dan developer. Membangun sistem yang membuat operasional bisnis berjalan otomatis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="col">
+  <div class="top">
+    <div class="mark">Lon<b>Z</b></div>
+    <nav class="nav-desktop">
+      <a href="#work">Karya</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#work">Karya</a>
+  <a href="#contact">Kontak</a>
+  <a href="mailto:Leon.lontoh07@gmail.com">Email</a>
+</div>
+
+<div class="open col">
+  <div class="kicker">Leonardo Juan Lontoh — Manado</div>
+  <h1>Saya membangun sistem yang membuat bisnis <em>berjalan otomatis.</em></h1>
+  <p class="intro">Konsultan ERP sekaligus developer. Dari migrasi ERP sampai aplikasi yang berjalan di atasnya.</p>
+  <div class="facts">
+    <span>ERP · Accurate Online</span>
+    <span>Flutter</span>
+    <span>Supabase</span>
+    <span>Analisis Bisnis</span>
+    <span>S.Kom — BINUS</span>
+  </div>
+</div>
+
+<div class="col"><div class="divider"><span>karya pilihan</span></div></div>
+
+<div class="col" id="work">
+
+  <article class="entry reveal">
+    <div class="entry-head">
+      <h3 class="entry-title">Crislen Apps</h3>
+      <span class="entry-year">2025</span>
+    </div>
+    <div class="entry-kind">Sistem gudang, terhubung langsung ke ERP</div>
+    <p>Aplikasi Flutter yang terhubung langsung ke Accurate Online — stok, order, dan barcode selalu sinkron tanpa input ganda.</p>
+    <div class="shot app">
+      <div class="ph"><img src="foto/crislen-cekstok.png" alt="Crislen Apps — Cek Stok dengan harga jual real-time"></div>
+    </div>
+    <ul class="built">
+      <li><span>—</span> Cek stok via scan barcode: nama barang, sisa stok, dan harga jual langsung tampil</li>
+      <li><span>—</span> Riwayat catatan reorder — pisah "belum diorder" vs "sudah diorder", dengan penanda alihan</li>
+      <li><span>—</span> Proses order per supplier, lalu picking & cetak label barcode ke printer</li>
+    </ul>
+    <div class="gallery app">
+      <div class="gitem"><div class="thumb" data-full="foto/crislen-apps.png" data-cap="Home — menu utama: Cek Stok, Stock Opname, Buat Barcode"><img src="foto/crislen-apps.png" alt="Home"></div><span class="gcap">Home</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/crislen-riwayat2.png" data-cap="Riwayat Catatan — Belum Diorder (7) vs Sudah Diorder (74), penanda ALIHAN"><img src="foto/crislen-riwayat2.png" alt="Riwayat Catatan"></div><span class="gcap">Riwayat</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/crislen-proses.png" data-cap="Proses Order — tab Perlu Supplier / Siap Kirim, centang barang lalu tetapkan supplier"><img src="foto/crislen-proses.png" alt="Proses Order"></div><span class="gcap">Proses Order</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/crislen-picking.png" data-cap="Picking — input Kode SKU (auto-verify nama barang dari Accurate), lalu cetak label"><img src="foto/crislen-picking.png" alt="Picking"></div><span class="gcap">Picking</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/crislen-printer.png" data-cap="Printer — status Bluetooth & test print label barcode"><img src="foto/crislen-printer.png" alt="Printer"></div><span class="gcap">Printer</span></div>
+    </div>
+    <p class="stack">Flutter · Supabase · PostgreSQL · Accurate API</p>
+  </article>
+
+  <article class="entry reveal">
+    <div class="entry-head">
+      <h3 class="entry-title">Xen Expense</h3>
+      <span class="entry-year">2025</span>
+    </div>
+    <div class="entry-kind">Aplikasi budgeting personal</div>
+    <p>Budgeting sistem amplop yang mengikuti siklus gajian, dihitung ulang real-time — jadi angkanya selalu jujur.</p>
+    <div class="shot app">
+      <div class="ph"><img src="foto/xen-expense.png" alt="Xen Expense — dashboard keuangan"></div>
+    </div>
+    <ul class="built">
+      <li><span>—</span> Home: kekayaan bersih, total aset/utang/piutang, ringkasan bulan berjalan</li>
+      <li><span>—</span> Budget amplop per kategori yang ikut siklus gajian</li>
+      <li><span>—</span> Kalkulator kurs multi-mata uang (EUR, IDR, USD) sumber ECB mid-market</li>
+      <li><span>—</span> Kalkulator pintar: harga per satuan, hitung timbangan, diskon bertingkat</li>
+    </ul>
+    <div class="gallery app">
+      <div class="gitem"><div class="thumb" data-full="foto/xen-budget.png" data-cap="Budget — atur amplop per kategori, ikut siklus gajian"><img src="foto/xen-budget.png" alt="Budget"></div><span class="gcap">Budget</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/xen-analisa.png" data-cap="Analisa — pemasukan vs pengeluaran, pola belanja per periode"><img src="foto/xen-analisa.png" alt="Analisa"></div><span class="gcap">Analisa</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/xen-kalkulator.png" data-cap="Kalkulator pintar — harga per satuan, hitung timbangan, diskon, kurs"><img src="foto/xen-kalkulator.png" alt="Kalkulator"></div><span class="gcap">Kalkulator</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/xen-kurs.png" data-cap="Kalkulator Kurs — konversi EUR → IDR, sumber ECB mid-market"><img src="foto/xen-kurs.png" alt="Kurs"></div><span class="gcap">Kurs</span></div>
+    </div>
+    <p class="stack">Flutter · Hive · OCR</p>
+  </article>
+
+  <article class="entry reveal">
+    <div class="entry-head">
+      <h3 class="entry-title">Cerita Cristy Academy</h3>
+      <span class="entry-year">2025</span>
+    </div>
+    <div class="entry-kind">Website & sistem ulasan</div>
+    <p>Company profile untuk akademi public speaking, lengkap dengan sistem ulasan termoderasi dan dashboard admin.</p>
+    <div class="shot web">
+      <div class="ph"><img src="foto/cca-website.png" alt="Cerita Cristy Academy — halaman utama website"></div>
+    </div>
+    <ul class="built">
+      <li><span>—</span> Ulasan dengan moderasi dan filter</li>
+      <li><span>—</span> Dashboard admin: pencarian, pagination, anti-spam</li>
+      <li><span>—</span> Konten Instagram — foto & video</li>
+    </ul>
+    <div class="gallery web">
+      <div class="gitem"><div class="thumb" data-full="foto/cca-ulasan.png" data-cap="Halaman Ulasan — rating, filter, dan urutan ulasan peserta"><img src="foto/cca-ulasan.png" alt="Halaman Ulasan"></div><span class="gcap">Ulasan</span></div>
+      <div class="gitem"><div class="thumb" data-full="foto/cca-tentang.png" data-cap="Tentang Kami — profil founder & lead trainer"><img src="foto/cca-tentang.png" alt="Tentang Kami"></div><span class="gcap">Tentang</span></div>
+    </div>
+    <p class="stack">HTML · CSS · JavaScript · Supabase</p>
+    <a class="visit" href="https://lonzgen.github.io/Cerita-Cristy-Academy/" target="_blank" rel="noopener">Kunjungi situs ↗</a>
+  </article>
+
+</div>
+
+<div class="col closing" id="contact">
+  <div class="divider" style="margin-bottom:34px"><span>kontak</span></div>
+  <h2>Terbuka untuk peluang di ERP, analisis sistem, dan pengembangan aplikasi.</h2>
+  <div class="actions">
+    <a href="mailto:Leon.lontoh07@gmail.com">Leon.lontoh07@gmail.com</a>
+    <a href="https://www.linkedin.com/in/leonardo-juan" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div>
+
+<footer>
+  <div class="col">
+    <p>Leonardo Juan Lontoh</p>
+    <p>Manado · WITA</p>
+  </div>
+</footer>
+
+<div class="lb" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Tutup">&times;</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const hb=document.getElementById('hamburger');
+const mm=document.getElementById('mobileMenu');
+function setMenu(open){
+  hb.classList.toggle('open',open);
+  mm.classList.toggle('open',open);
+  hb.setAttribute('aria-expanded',open);
+  mm.setAttribute('aria-hidden',!open);
+  hb.setAttribute('aria-label',open?'Tutup menu':'Buka menu');
+}
+hb.addEventListener('click',()=>setMenu(!mm.classList.contains('open')));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+
+// lightbox
+const lb=document.getElementById('lightbox');
+const lbImg=document.getElementById('lbImg');
+const lbCap=document.getElementById('lbCap');
+function openLb(src,cap){lbImg.src=src;lbCap.textContent=cap||'';lb.classList.add('open');lb.setAttribute('aria-hidden','false')}
+function closeLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbImg.src=''}
+document.querySelectorAll('.thumb').forEach(t=>{
+  t.addEventListener('click',()=>openLb(t.dataset.full,t.dataset.cap));
+});
+document.getElementById('lbClose').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+</script>
+</body>
+</html>
